@@ -5,3 +5,5 @@ __pycache__/
 apartment-atlas-site/dist/
 .env
 .env.*
+.vercel
+.env*
