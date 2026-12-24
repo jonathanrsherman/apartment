@@ -1,0 +1,804 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9917,
+          40.7144
+        ]
+      },
+      "properties": {
+        "key": "Near Metrograph (area only)",
+        "precision": "Approximate area",
+        "longitude": -73.9917,
+        "latitude": 40.7144,
+        "geocode_source": "Manually positioned neighborhood / landmark reference; not the apartment address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.006030716907,
+          40.707985707977
+        ]
+      },
+      "properties": {
+        "key": "99 John St, New York, NY",
+        "precision": "Supplied address",
+        "longitude": -74.006030716907,
+        "latitude": 40.707985707977,
+        "matchedAddress": "99 JOHN ST, NEW YORK, NY, 10038",
+        "geocode_source": "US Census Geocoder / Public_AR_Current; interpolated street address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9818,
+          40.7477
+        ]
+      },
+      "properties": {
+        "key": "Park Ave & 34th St (intersection)",
+        "precision": "Approximate area",
+        "longitude": -73.9818,
+        "latitude": 40.7477,
+        "geocode_source": "Manually positioned neighborhood / landmark reference; not the apartment address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9904,
+          40.7347
+        ]
+      },
+      "properties": {
+        "key": "Union Square (area only)",
+        "precision": "Approximate area",
+        "longitude": -73.9904,
+        "latitude": 40.7347,
+        "geocode_source": "Manually positioned neighborhood / landmark reference; not the apartment address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9819,
+          40.7265
+        ]
+      },
+      "properties": {
+        "key": "Tompkins Square Park (area only)",
+        "precision": "Approximate area",
+        "longitude": -73.9819,
+        "latitude": 40.7265,
+        "geocode_source": "Manually positioned neighborhood / landmark reference; not the apartment address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.987,
+          40.718
+        ]
+      },
+      "properties": {
+        "key": "Lower East Side (neighborhood only)",
+        "precision": "Approximate area",
+        "longitude": -73.987,
+        "latitude": 40.718,
+        "geocode_source": "Manually positioned neighborhood / landmark reference; not the apartment address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.968539196061,
+          40.801830750084
+        ]
+      },
+      "properties": {
+        "key": "949 West End Ave, New York, NY 10025",
+        "precision": "Supplied address",
+        "longitude": -73.968539196061,
+        "latitude": 40.801830750084,
+        "matchedAddress": "949 W END AVE, NEW YORK, NY, 10025",
+        "geocode_source": "US Census Geocoder / Public_AR_Current; interpolated street address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.983180765519,
+          40.719776086004
+        ]
+      },
+      "properties": {
+        "key": "195 Stanton St, New York, NY",
+        "precision": "Inferred address",
+        "longitude": -73.983180765519,
+        "latitude": 40.719776086004,
+        "matchedAddress": "195 STANTON ST, NEW YORK, NY, 10002",
+        "geocode_source": "US Census Geocoder / Public_AR_Current; interpolated street address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.998064405487,
+          40.717808804916
+        ]
+      },
+      "properties": {
+        "key": "120 Mulberry St, New York, NY",
+        "precision": "Inferred address",
+        "longitude": -73.998064405487,
+        "latitude": 40.717808804916,
+        "matchedAddress": "120 MULBERRY ST, NEW YORK, NY, 10013",
+        "geocode_source": "US Census Geocoder / Public_AR_Current; interpolated street address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.998305559737,
+          40.717689658535
+        ]
+      },
+      "properties": {
+        "key": "115 Mulberry St, New York, NY",
+        "precision": "Inferred address",
+        "longitude": -73.998305559737,
+        "latitude": 40.717689658535,
+        "matchedAddress": "115 MULBERRY ST, NEW YORK, NY, 10013",
+        "geocode_source": "US Census Geocoder / Public_AR_Current; interpolated street address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.998122900098,
+          40.717983610034
+        ]
+      },
+      "properties": {
+        "key": "123 Mulberry St, New York, NY",
+        "precision": "Inferred address",
+        "longitude": -73.998122900098,
+        "latitude": 40.717983610034,
+        "matchedAddress": "123 MULBERRY ST, NEW YORK, NY, 10013",
+        "geocode_source": "US Census Geocoder / Public_AR_Current; interpolated street address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.968622645365,
+          40.754854257594
+        ]
+      },
+      "properties": {
+        "key": "941 2nd Ave, New York, NY",
+        "precision": "Inferred address",
+        "longitude": -73.968622645365,
+        "latitude": 40.754854257594,
+        "matchedAddress": "941 2ND AVE, NEW YORK, NY, 10022",
+        "geocode_source": "US Census Geocoder / Public_AR_Current; interpolated street address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.989614750489,
+          40.765337936727
+        ]
+      },
+      "properties": {
+        "key": "434 West 52nd St, New York, NY",
+        "precision": "Inferred address",
+        "longitude": -73.989614750489,
+        "latitude": 40.765337936727,
+        "matchedAddress": "434 W 52ND ST, NEW YORK, NY, 10019",
+        "geocode_source": "US Census Geocoder / Public_AR_Current; interpolated street address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.977505192563,
+          40.725799177047
+        ]
+      },
+      "properties": {
+        "key": "396 East 10th St, New York, NY",
+        "precision": "Supplied address",
+        "longitude": -73.977505192563,
+        "latitude": 40.725799177047,
+        "matchedAddress": "396 E 10TH ST, NEW YORK, NY, 10009",
+        "geocode_source": "US Census Geocoder / Public_AR_Current; interpolated street address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.992738490487,
+          40.715008288099
+        ]
+      },
+      "properties": {
+        "key": "11 Allen St, New York, NY",
+        "precision": "Inferred address",
+        "longitude": -73.992738490487,
+        "latitude": 40.715008288099,
+        "matchedAddress": "11 ALLEN ST, NEW YORK, NY, 10002",
+        "geocode_source": "US Census Geocoder / Public_AR_Current; interpolated street address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.974232222243,
+          40.744891501689
+        ]
+      },
+      "properties": {
+        "key": "330 East 35th St, New York, NY",
+        "precision": "Inferred address",
+        "longitude": -73.974232222243,
+        "latitude": 40.744891501689,
+        "matchedAddress": "330 E 35TH ST, NEW YORK, NY, 10016",
+        "geocode_source": "US Census Geocoder / Public_AR_Current; interpolated street address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.974297068714,
+          40.744918781619
+        ]
+      },
+      "properties": {
+        "key": "326 East 35th St, New York, NY",
+        "precision": "Inferred address",
+        "longitude": -73.974297068714,
+        "latitude": 40.744918781619,
+        "matchedAddress": "326 E 35TH ST, NEW YORK, NY, 10016",
+        "geocode_source": "US Census Geocoder / Public_AR_Current; interpolated street address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.989202258104,
+          40.764344705158
+        ]
+      },
+      "properties": {
+        "key": "422 West 51st St, New York, NY",
+        "precision": "Inferred address",
+        "longitude": -73.989202258104,
+        "latitude": 40.764344705158,
+        "matchedAddress": "422 W 51ST ST, NEW YORK, NY, 10019",
+        "geocode_source": "US Census Geocoder / Public_AR_Current; interpolated street address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.990026633025,
+          40.764006846824
+        ]
+      },
+      "properties": {
+        "key": "439 W 50th St, New York, NY",
+        "precision": "Inferred address",
+        "longitude": -73.990026633025,
+        "latitude": 40.764006846824,
+        "matchedAddress": "439 W 50TH ST, NEW YORK, NY, 10019",
+        "geocode_source": "US Census Geocoder / Public_AR_Current; interpolated street address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.99104525832,
+          40.760723146952
+        ]
+      },
+      "properties": {
+        "key": "653 9th Avenue, New York, NY",
+        "precision": "Inferred address",
+        "longitude": -73.99104525832,
+        "latitude": 40.760723146952,
+        "matchedAddress": "653 9TH AVE, NEW YORK, NY, 10036",
+        "geocode_source": "US Census Geocoder / Public_AR_Current; interpolated street address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.984334765727,
+          40.727901223113
+        ]
+      },
+      "properties": {
+        "key": "424 East 9th St, New York, NY",
+        "precision": "Inferred address",
+        "longitude": -73.984334765727,
+        "latitude": 40.727901223113,
+        "matchedAddress": "424 E 9TH ST, NEW YORK, NY, 10009",
+        "geocode_source": "US Census Geocoder / Public_AR_Current; interpolated street address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.978560826604,
+          40.724819905295
+        ]
+      },
+      "properties": {
+        "key": "343 East 8th St, New York, NY",
+        "precision": "Inferred address",
+        "longitude": -73.978560826604,
+        "latitude": 40.724819905295,
+        "matchedAddress": "343 E 8TH ST, NEW YORK, NY, 10009",
+        "geocode_source": "US Census Geocoder / Public_AR_Current; interpolated street address"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0091,
+          40.7075
+        ]
+      },
+      "properties": {
+        "key": "Financial District (neighborhood only)",
+        "precision": "Approximate area",
+        "longitude": -74.0091,
+        "latitude": 40.7075,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9835,
+          40.727
+        ]
+      },
+      "properties": {
+        "key": "East Village (neighborhood only)",
+        "precision": "Approximate area",
+        "longitude": -73.9835,
+        "latitude": 40.727,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9922,
+          40.7177
+        ]
+      },
+      "properties": {
+        "key": "Eldridge St & Grand St (intersection)",
+        "precision": "Approximate area",
+        "longitude": -73.9922,
+        "latitude": 40.7177,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.992,
+          40.7184
+        ]
+      },
+      "properties": {
+        "key": "118 Eldridge St, New York, NY 10002",
+        "precision": "Supplied address",
+        "longitude": -73.992,
+        "latitude": 40.7184,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.991,
+          40.7188
+        ]
+      },
+      "properties": {
+        "key": "279 Broome St, New York, NY 10002",
+        "precision": "Supplied address",
+        "longitude": -73.991,
+        "latitude": 40.7188,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.991,
+          40.7158
+        ]
+      },
+      "properties": {
+        "key": "Orchard St & Canal St (intersection)",
+        "precision": "Approximate area",
+        "longitude": -73.991,
+        "latitude": 40.7158,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9806,
+          40.7307
+        ]
+      },
+      "properties": {
+        "key": "Avenue A & E 14th St (intersection)",
+        "precision": "Approximate area",
+        "longitude": -73.9806,
+        "latitude": 40.7307,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9833,
+          40.7304
+        ]
+      },
+      "properties": {
+        "key": "E 13th St & 1st Ave (intersection)",
+        "precision": "Approximate area",
+        "longitude": -73.9833,
+        "latitude": 40.7304,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9819,
+          40.7681
+        ]
+      },
+      "properties": {
+        "key": "Columbus Circle (area only)",
+        "precision": "Approximate area",
+        "longitude": -73.9819,
+        "latitude": 40.7681,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9912,
+          40.7643
+        ]
+      },
+      "properties": {
+        "key": "Midtown West / Hell's Kitchen (neighborhood only)",
+        "precision": "Approximate area",
+        "longitude": -73.9912,
+        "latitude": 40.7643,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9925,
+          40.7561
+        ]
+      },
+      "properties": {
+        "key": "W 38th St & 9th Ave (intersection)",
+        "precision": "Approximate area",
+        "longitude": -73.9925,
+        "latitude": 40.7561,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9872,
+          40.7496
+        ]
+      },
+      "properties": {
+        "key": "Herald Square (area only)",
+        "precision": "Approximate area",
+        "longitude": -73.9872,
+        "latitude": 40.7496,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.994,
+          40.7488
+        ]
+      },
+      "properties": {
+        "key": "W 28th St & 8th Ave (intersection)",
+        "precision": "Approximate area",
+        "longitude": -73.994,
+        "latitude": 40.7488,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9755,
+          40.7468
+        ]
+      },
+      "properties": {
+        "key": "Murray Hill (neighborhood only)",
+        "precision": "Approximate area",
+        "longitude": -73.9755,
+        "latitude": 40.7468,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.979,
+          40.7354
+        ]
+      },
+      "properties": {
+        "key": "E 20th St (street only, Gramercy)",
+        "precision": "Approximate area",
+        "longitude": -73.979,
+        "latitude": 40.7354,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0036,
+          40.7449
+        ]
+      },
+      "properties": {
+        "key": "9th Ave & W 21st St (intersection)",
+        "precision": "Approximate area",
+        "longitude": -74.0036,
+        "latitude": 40.7449,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0009,
+          40.7429
+        ]
+      },
+      "properties": {
+        "key": "8th Ave & W 19th St (intersection)",
+        "precision": "Approximate area",
+        "longitude": -74.0009,
+        "latitude": 40.7429,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9789,
+          40.7765
+        ]
+      },
+      "properties": {
+        "key": "W 69th St & Columbus Ave (intersection)",
+        "precision": "Approximate area",
+        "longitude": -73.9789,
+        "latitude": 40.7765,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0133,
+          40.7097
+        ]
+      },
+      "properties": {
+        "key": "123 Washington St, New York, NY",
+        "precision": "Supplied address",
+        "longitude": -74.0133,
+        "latitude": 40.7097,
+        "geocode_source": "Manual approximate map placement from the user-supplied address or area; exact building coordinates were not verified."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9716,
+          40.7994
+        ]
+      },
+      "properties": {
+        "key": "Upper West Side (neighborhood only)",
+        "precision": "Approximate area",
+        "longitude": -73.9716,
+        "latitude": 40.7994,
+        "geocode_source": "Neighborhood reference only; the provider does not publish the exact address on this page."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9658,
+          40.8078
+        ]
+      },
+      "properties": {
+        "key": "Columbia University area (approximate)",
+        "precision": "Approximate area",
+        "longitude": -73.9658,
+        "latitude": 40.8078,
+        "geocode_source": "Neighborhood reference only; the provider does not publish the exact address on this page."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9719,
+          40.8001
+        ]
+      },
+      "properties": {
+        "key": "Central Park West Home (UWS area only)",
+        "precision": "Approximate area",
+        "longitude": -73.9719,
+        "latitude": 40.8001,
+        "geocode_source": "Neighborhood reference only; the provider does not publish the exact address on this page."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9499,
+          40.7126
+        ]
+      },
+      "properties": {
+        "key": "Lorimer Williamsburg Home (area only)",
+        "precision": "Approximate area",
+        "longitude": -73.9499,
+        "latitude": 40.7126,
+        "geocode_source": "Neighborhood reference only; the provider does not publish the exact address on this page."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.956,
+          40.7152
+        ]
+      },
+      "properties": {
+        "key": "Meserole Williamsburg Home (area only)",
+        "precision": "Approximate area",
+        "longitude": -73.956,
+        "latitude": 40.7152,
+        "geocode_source": "Neighborhood reference only; the provider does not publish the exact address on this page."
+      }
+    }
+  ]
+}

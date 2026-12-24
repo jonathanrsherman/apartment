@@ -1,0 +1,42 @@
+[
+  {
+    "file": "app.js",
+    "sha": "25ce36197fdf226b63ecb329f5f3c0ec9511e040",
+    "size": 33884
+  },
+  {
+    "file": "data/apartment_contacts_2026.csv",
+    "sha": "e400d535039c5f93c59fd6de468de2809b9e184b",
+    "size": 28095
+  },
+  {
+    "file": "data/apartment_search_2026.csv",
+    "sha": "59da35895ee915eddb405359a76f7807d8c188a7",
+    "size": 86538
+  },
+  {
+    "file": "data/buildings.geojson",
+    "sha": "48cf9c69446a0908f2dade3dd373eaaf21c39b70",
+    "size": 1543398
+  },
+  {
+    "file": "data/contacts.json",
+    "sha": "9e4ed41dd7f3fd18e8c3fcfde4edab0c3e28e117",
+    "size": 59530
+  },
+  {
+    "file": "data/listings.json",
+    "sha": "26936fff706b96345cc04ecb7235fb982f993091",
+    "size": 164836
+  },
+  {
+    "file": "index.html",
+    "sha": "5054b0ac669334d373683d13859f0202bdae6cc8",
+    "size": 9787
+  },
+  {
+    "file": "style.css",
+    "sha": "8619c5b121fe0beeecf4739efa638f9de162980d",
+    "size": 20831
+  }
+]

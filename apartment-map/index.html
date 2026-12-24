@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>NYC apartment hunt | Apartment Atlas</title>
+  <link rel="stylesheet" href="https://cesium.com/downloads/cesiumjs/releases/1.146/Build/Cesium/Widgets/widgets.css">
+  <link rel="stylesheet" href="style.css?v=8">
+  <script defer src="https://cesium.com/downloads/cesiumjs/releases/1.146/Build/Cesium/Cesium.js"></script>
+  <script defer src="app.js?v=8"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="identity" href="#top" aria-label="Apartment Atlas home"><span class="identity-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><strong>Apartment Atlas</strong></a>
+    <nav class="primary-nav" aria-label="Main navigation"><a class="nav-active" href="?view=rentals#top" data-view="rentals" aria-current="page">Rentals</a><a href="?view=map#map" data-view="map">Map search</a><a href="?view=shortlist#results" data-view="shortlist">Shortlist</a><a href="?view=contacts#contacts" data-view="contacts">Contacts</a></nav>
+    <a class="download" href="data/apartment_search_2026.csv" download>Download CSV <span aria-hidden="true">↓</span></a>
+  </header>
+  <main id="top">
+    <section class="searchbar" aria-label="Search filters">
+      <div class="search-field"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input id="search" type="search" placeholder="Address, neighborhood, subway or amenity" aria-label="Search listings" autocomplete="off"></div>
+      <label class="filter-select"><span>Location</span><select id="hood"><option value="">All areas</option></select></label>
+      <label class="filter-select price-select"><span>Min monthly</span><select id="min-price"><option value="0" selected>Any price</option><option value="1500">$1,500</option><option value="1800">$1,800</option><option value="2000">$2,000</option><option value="2200">$2,200</option><option value="2500">$2,500</option></select></label>
+      <label class="filter-select price-select"><span>Max monthly</span><select id="price"><option value="99999" selected>Any price</option><option value="2000">$2,000</option><option value="2400">$2,400</option><option value="2500">$2,500</option><option value="2600">$2,600</option><option value="2800">$2,800</option><option value="3000">$3,000</option><option value="3500">$3,500</option><option value="4000">$4,000</option><option value="5000">$5,000</option></select></label>
+      <details class="more-filters"><summary>More filters <span class="chevron" aria-hidden="true">⌄</span></summary><div class="filter-popover"><strong>Listing filters</strong><label>Source<select id="source"><option value="">All sources</option></select></label><label>Home type<select id="type"><option value="">Any type</option><option value="Private room">Private room</option><option value="Studio">Studio</option><option value="1BR">1BR</option></select></label><label>Dishwasher<select id="dishwasher"><option value="">Any</option><option value="Yes">Listed as included</option></select></label><label>Deposit<select id="deposit"><option value="">Any</option><option value="deposit-free">Deposit-free option</option></select></label><label>Credit<select id="credit"><option value="">Any</option><option value="no-credit">No credit history required</option></select></label><label>Lease<select id="lease"><option value="">Any</option><option value="12-month">12-month rate or term</option></select></label><label>Utilities + internet<select id="utilities"><option value="">Any</option><option value="Included">Listed as included</option></select></label><label>Laundry<select id="laundry"><option value="">Any</option><option value="unit">In unit</option></select></label><label class="check"><input id="related" type="checkbox" checked><span>Include related property cards</span></label><label class="check"><input id="occupied" type="checkbox" checked><span>Include occupied rooms</span></label></div></details>
+      <button id="clear" class="clear-button" type="button">Clear</button>
+    </section>
+    <div class="workspace">
+      <aside class="sidebar" aria-label="Apartment search results" tabindex="-1">
+        <div class="results-heading"><div><p class="results-eyebrow">Your NYC apartment hunt</p><h1>Places to rent</h1><p id="count" aria-live="polite">Loading listings…</p></div><span id="total" class="total-pill">Loading…</span></div>
+        <div class="sort-row"><span>Search results</span><label for="sort">Sort by <select id="sort"><option value="location">Map order</option><option value="rent">Lowest rent</option><option value="name">Name</option></select></label></div>
+        <div id="results" class="results"></div>
+        <div class="sidebar-footnote"><span class="footnote-icon" aria-hidden="true">i</span><p>New leads checked November 24, 2026. Earlier listings are historical snapshots; confirm availability and terms with the provider.</p></div>
+      </aside>
+      <section id="map" class="map-shell" aria-label="Interactive 3D apartment map" tabindex="-1">
+        <div id="cesium-map"></div>
+        <div class="map-topline"><div class="map-title"><span class="map-title-icon" aria-hidden="true">⌖</span><div><strong>NYC map</strong><span id="mapped-count">Mapped locations</span></div></div><div class="map-actions"><button id="building-source" type="button" aria-controls="building-panel" aria-expanded="false">Buildings</button><button id="basemap" type="button" title="Switch map imagery">Aerial map</button><button id="view" type="button" title="Change map view">Top-down</button><button id="home" type="button" title="Show all locations">Show all</button></div></div>
+        <div id="building-panel" class="building-panel" hidden><strong>Building layer</strong><p>The NYC model adds 3D shapes, but its buildings have no photo textures. Use the aerial map for photographic ground imagery.</p><form id="ion-form"><label for="ion-token">Cesium ion access token</label><input id="ion-token" type="password" autocomplete="off" placeholder="Paste token, or use saved token"><button type="submit">Use NYC 3D Buildings</button></form><button id="use-local" class="local-button" type="button">Use bundled building shapes</button><button id="hide-buildings" class="local-button" type="button">Hide buildings to view aerial photo</button><small id="building-message">A token needs read access to asset 75343. You can create one on <a href="https://ion.cesium.com/tokens" target="_blank" rel="noopener noreferrer">Cesium ion’s token page</a>. A token you enter is kept for this browser tab.</small></div>
+        <div class="map-bottom"><div class="legend" aria-label="Location accuracy"><span><i class="supplied"></i>Supplied address</span><span><i class="inferred"></i>Inferred address</span><span><i class="approx"></i>Approximate area</span></div><div id="status" role="status">Loading 3D map…</div></div>
+        <article id="detail" class="detail" aria-label="Location details" hidden></article>
+      </section>
+    </div>
+    <section id="contacts" class="contacts-shell" aria-label="Apartment opportunity contacts" tabindex="-1" hidden>
+      <div class="contacts-heading"><div><p class="results-eyebrow">Your NYC apartment hunt</p><h1>Opportunity contacts</h1><p id="contact-summary" aria-live="polite">Loading contacts…</p></div><div class="contacts-heading-actions"><a class="contacts-download" href="data/apartment_contacts_2026.csv" download>Download contacts CSV ↓</a><button id="outreach-export" type="button">Export outreach CSV ↓</button></div></div>
+      <div class="contacts-intro">Use Compose message to prepare a personal inquiry. Drafts and addresses you enter are saved in this browser; export the outreach CSV for a separate copy. Open the source page for Craigslist or provider replies. The dashboard does not send messages automatically.</div>
+      <div class="contacts-toolbar"><label for="contact-search">Search contacts</label><input id="contact-search" type="search" placeholder="Title, neighborhood, contact, or post ID" autocomplete="off"><span id="contact-copy-status" role="status" aria-live="polite"></span></div>
+      <section id="outreach-composer" class="outreach-composer" aria-labelledby="outreach-title" hidden>
+        <div class="outreach-head"><div><p class="results-eyebrow">Listing inquiry</p><h2 id="outreach-title">Compose message</h2><p id="outreach-route"></p></div><button id="outreach-close" type="button" aria-label="Close message composer">×</button></div>
+        <div class="outreach-fields"><label>Message type<select id="outreach-template"><option value="initial">Initial inquiry</option><option value="tour">Request a tour</option><option value="followup">Follow up</option></select></label><label>Recipient email, if known<input id="outreach-email" type="email" autocomplete="email" placeholder="landlord@example.com"></label><label class="outreach-wide">Subject<input id="outreach-subject" type="text"></label><label class="outreach-wide">Message<textarea id="outreach-body" rows="9"></textarea></label></div>
+        <div class="outreach-actions"><button id="outreach-save" type="button">Save draft</button><button id="outreach-copy" type="button">Copy message</button><button id="outreach-email-open" type="button">Open email draft</button><a id="outreach-source" href="#" target="_blank" rel="noopener noreferrer">Open source reply ↗</a><button id="outreach-sent" type="button">Mark sent</button></div>
+        <p id="outreach-status" role="status" aria-live="polite"></p>
+      </section>
+      <div id="contact-results" class="contact-results"></div>
+    </section>
+  </main>
+</body>
+</html>

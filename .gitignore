@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.zip
+# stale build output from 2026-11-12; the live site is built from apartment-map/
+apartment-atlas-site/dist/
+.env
+.env.*
