@@ -18,3 +18,7 @@ An interactive map and dashboard of NYC listings from Listings Project, Roomrs, 
 | `apartment-atlas-site/` | Vercel deployment notes. The built `dist/` is not committed. |
 | `notes/`, `research-*.md` | Per-listing notes and research |
 | `build.py`, `*.csv`, `apartment_map_handoff.json` | First-pass data build and handoff |
+
+## Scheduled search
+
+`automations/daily-nyc-sublet-scout.md` holds the prompt for the daily sublet search that runs in Claude.
